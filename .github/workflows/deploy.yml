@@ -21,7 +21,7 @@ jobs:
           cache: maven
 
       - name: Tests ausführen
-        run: ./mvnw test
+        run: bash ./mvnw test
 
   build:
     name: Jar bauen
@@ -38,7 +38,7 @@ jobs:
           cache: maven
 
       - name: Jar bauen
-        run: ./mvnw clean package -DskipTests
+        run: bash ./mvnw clean package -DskipTests
 
       - name: Jar als Artefakt hochladen
         uses: actions/upload-artifact@v4
