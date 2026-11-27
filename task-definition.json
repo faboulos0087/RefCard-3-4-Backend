@@ -4,11 +4,11 @@
   "requiresCompatibilities": ["FARGATE"],
   "cpu": "512",
   "memory": "1024",
-  "executionRoleArn": "arn:aws:iam::211125356770:role/LabRole",
+  "executionRoleArn": "arn:aws:iam::702326925761:role/LabRole",
   "containerDefinitions": [
     {
       "name": "biztrips-backend",
-      "image": "211125356770.dkr.ecr.us-east-1.amazonaws.com/biztrips-backend:latest",
+      "image": "702326925761.dkr.ecr.us-east-1.amazonaws.com/biztrips-backend:latest",
       "portMappings": [{ "containerPort": 8080, "protocol": "tcp" }],
       "essential": true,
       "environment": [
@@ -19,7 +19,7 @@
       "secrets": [
         {
           "name": "SPRING_DATASOURCE_PASSWORD",
-          "valueFrom": "arn:aws:secretsmanager:us-east-1:211125356770:secret:biztrips-backend-db-password"
+          "valueFrom": "arn:aws:secretsmanager:us-east-1:702326925761:secret:biztrips-backend-db-password"
         }
       ],
       "logConfiguration": {
